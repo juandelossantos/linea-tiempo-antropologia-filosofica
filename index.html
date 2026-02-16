@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Línea del tiempo crítica y comentada sobre las concepciones filosóficas del ser humano a lo largo de la historia: Aristóteles, Tomás de Aquino, Descartes, Pascal y Foucault.">
+    <meta property="og:title" content="Concepciones Filosóficas del Ser Humano">
+    <meta property="og:description" content="Línea del tiempo interactiva - Antropología Filosófica UNAD">
+    <meta property="og:type" content="website">
+    <title>Línea del Tiempo | Antropología Filosófica</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📜</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header / Hero -->
+    <header class="hero">
+        <div class="container">
+            <h1>Línea del Tiempo</h1>
+            <p class="subtitle">Análisis comparativo de concepciones filosóficas del ser humano en la historia</p>
+            <div class="meta-info">
+                <p><strong>Estudiante:</strong> David Emilio Sierra Puentes</p>
+                <p><strong>Docente:</strong> Marisol Erazo Huertas</p>
+                <p><strong>Curso:</strong> Antropología Filosófica – Código 407011</p>
+                <p><strong>Fecha:</strong> Febrero 2026</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Filtros -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters-inline">
+                <div class="filter-group">
+                    <label for="epoch-filter">Filtrar por época:</label>
+                    <select id="epoch-filter" class="filter-dropdown">
+                        <option value="all">Todas</option>
+                        <option value="antiguedad">Antigüedad</option>
+                        <option value="edad-media">Edad Media</option>
+                        <option value="modernidad">Modernidad</option>
+                        <option value="contemporaneidad">Contemporaneidad</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="philosopher-filter">Filtrar por filósofo:</label>
+                    <select id="philosopher-filter" class="filter-dropdown">
+                        <option value="all">Todos</option>
+                        <option value="aristoteles">Aristóteles</option>
+                        <option value="tomas-de-aquino">Tomás de Aquino</option>
+                        <option value="descartes">Descartes</option>
+                        <option value="pascal">Pascal</option>
+                        <option value="foucault">Foucault</option>
+                    </select>
+                </div>
+                
+                <a href="#reflexion-personal" class="reflection-link">Ir a reflexión personal</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Línea del Tiempo -->
+    <section class="timeline-section">
+        <div class="container">
+            <!-- Swiper -->
+            <div class="swiper">
+                <div class="swiper-wrapper">
+
+                <!-- Tarjeta 1: Aristóteles -->
+                <div class="swiper-slide">
+                <article class="timeline-card" data-epoch="antiguedad" data-philosopher="aristoteles" id="aristoteles">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <span class="epoch-badge" style="background-color: #1a73e8;">Antigüedad</span>
+                            <h2>Aristóteles</h2>
+                            <p class="dates">384 – 322 a.C.</p>
+                            <p class="location">Grecia clásica, periodo helenístico temprano. Discípulo de Platón, fundador del Liceo en Atenas.</p>
+                        </div>
+
+                        <blockquote class="main-quote">
+                            "El alma es aquello por lo cual vivimos, sentimos, nos movemos y entendemos."
+                            <cite><a href="referencias.html#ref-aristoteles-1978" target="_blank">(Aristóteles, 350 a.C./1978, Libro II)</a></cite>
+                        </blockquote>
+
+                        <div class="card-section">
+                            <h3>Concepción del ser humano</h3>
+                            <p>Aristóteles plantea que el ser humano no es un alma atrapada en un cuerpo (como creía su maestro Platón), sino una unidad inseparable. Su doctrina del hilemorfismo dice que todo ser está compuesto de materia (<span class="greek-word" data-tooltip="hylē">ὕλη</span>) y forma (<span class="greek-word" data-tooltip="morphḗ">μορφή</span>). El alma no es una sustancia aparte, es el principio vital que le da forma y actividad al cuerpo. Una analogía: el alma es al cuerpo lo que la visión es al ojo, su función, su acto.</p>
+                            
+                            <p>Aristóteles distingue tres tipos de alma: la vegetativa (nutrición y reproducción, que compartimos con las plantas), la sensitiva (percepción y movimiento, que compartimos con los animales) y la racional (pensamiento abstracto y deliberación, exclusiva del ser humano). Es esta última la que nos define como <span class="greek-word" data-tooltip="zōion logikón">ζῷον λογικόν</span> (animal racional): un ser que comparte su animalidad con otras criaturas pero que se distingue por su capacidad de <span class="greek-word" data-tooltip="lógos">λόγος</span> (razón y lenguaje).</p>
+                            
+                            <p>Para Aristóteles, el alma racional proviene "de fuera", no de la materia, y es la que nos permite conocer, deliberar y elegir. La felicidad (<span class="greek-word" data-tooltip="eudaimonía">εὐδαιμονία</span>) no es un estado momentáneo sino el ejercicio virtuoso de esta racionalidad a lo largo de toda la vida.</p>
+                        </div>
+
+                        <div class="card-section">
+                            <h3>Contexto histórico-cultural</h3>
+                            <p>La Grecia del siglo IV a.C. vive el apogeo y declive de la polis democrática ateniense. Aristóteles fue tutor de Alejandro Magno (lo cual lo sitúa en la intersección entre el mundo griego clásico y la expansión helenística). Aristóteles se propone sistematizar prácticamente todo el saber de su época. Su concepción del ser humano refleja la valoración griega de la razón como lo más elevado, y también su idea del hombre como <span class="greek-word" data-tooltip="zōion politikón">ζῷον πολιτικόν</span> (animal político): la vida en comunidad como condición necesaria para alcanzar la virtud.</p>
+                        </div>
+
+                        <div class="card-section critical">
+                            <h3>Comentario crítico (cambios y continuidades)</h3>
+                            <p>Aquí Aristóteles rompe (parcialmente) con su maestro Platón. Mientras Platón ve el alma como una realidad separada y preexistente, como prisionera en el cuerpo, Aristóteles insiste: no hay alma sin cuerpo ni cuerpo humano sin alma. Esta visión unitaria anticipa debates contemporáneos sobre la relación mente-cerebro. Pero Aristóteles mantiene la jerarquía griega que pone la razón por encima de los sentidos y las emociones, una herencia que la filosofía medieval y moderna retomarán y transformarán.</p>
+                        </div>
+                    </div>
+                </article>
+                </div>
+
+                <!-- Tarjeta 2: Tomás de Aquino -->
+                <div class="swiper-slide">
+                <article class="timeline-card" data-epoch="edad-media" data-philosopher="tomas-de-aquino" id="tomas-de-aquino">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <span class="epoch-badge" style="background-color: #e65100;">Edad Media</span>
+                            <h2>Tomás de Aquino</h2>
+                            <p class="dates">1225 – 1274</p>
+                            <p class="location">Europa medieval, apogeo de la escolástica. Fraile dominico. Contexto de las universidades medievales y el redescubrimiento de Aristóteles vía traducciones árabes.</p>
+                        </div>
+
+                        <blockquote class="main-quote">
+                            "El hombre es el único animal capaz de elegir sus propios fines."
+                            <cite>— Tomás de Aquino</cite>
+                        </blockquote>
+
+                        <div class="card-section">
+                            <h3>Concepción del ser humano</h3>
+                            <p>Tomás de Aquino intenta una síntesis entre Aristóteles (filósofo pagano) y la teología cristiana. Retoma de Aristóteles la idea del ser humano como compuesto de cuerpo y alma, y la noción de alma racional, pero la transforma al meterla en el marco de la creación divina.</p>
+                            
+                            <p>Para Aquino, el alma racional es creada directamente por Dios para cada ser humano individual (lo cual le da una dignidad inherente). A diferencia de los animales, el ser humano puede conocer a Dios y orientar libremente su vida hacia el bien. Aquino le da a la razón humana un poder mucho más grande que Agustín de Hipona, pero está convencido de algo: el ser humano no usará bien estos poderes si no está guiado e iluminado por la gracia de Dios.</p>
+                            
+                            <p>Se produce así lo que <a href="referencias.html#ref-cassirer-1967" target="_blank">Cassirer (1944/1967)</a> describe como una "subversión completa de los valores griegos": lo que en la Antigüedad parecía ser el privilegio supremo del hombre (su razón autónoma) aparece ahora como su peligro y tentación. La soberbia de la razón autosuficiente es el pecado, la humildad ante Dios es la virtud.</p>
+                        </div>
+
+                        <div class="card-section">
+                            <h3>Contexto histórico-cultural</h3>
+                            <p>El siglo XIII europeo: dominio de la Iglesia católica sobre la vida intelectual, cruzadas, sistema feudal, y el nacimiento de las universidades (París, Oxford, Bolonia). El redescubrimiento de Aristóteles (traducido del árabe y del griego) genera una crisis intelectual: ¿cómo conciliar filosofía pagana con fe cristiana? Aquino responde con una síntesis que le da a la razón un lugar dentro de la fe. Su obra refleja una época donde todo conocimiento debía justificarse (al final) ante la autoridad teológica.</p>
+                        </div>
+
+                        <div class="card-section critical">
+                            <h3>Comentario crítico (cambios y continuidades)</h3>
+                            <p>Aquino mantiene continuidad con Aristóteles (estructura hilemórfica, valoración de la razón), pero introduce una ruptura fundamental: el ser humano ya no se basta a sí mismo. La razón griega (autónoma y soberana) queda subordinada a la gracia divina. El ser humano medieval es una criatura dependiente, su grandeza no viene de sí mismo sino de su relación con Dios. Esta tensión entre razón y fe será precisamente lo que la Modernidad intentará resolver (eliminando la dependencia teológica).</p>
+                        </div>
+                    </div>
+                </article>
+                </div>
+
+                <!-- Tarjeta 3: René Descartes -->
+                <div class="swiper-slide">
+                <article class="timeline-card" data-epoch="modernidad" data-philosopher="descartes" id="descartes">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <span class="epoch-badge" style="background-color: #7b1fa2;">Modernidad</span>
+                            <h2>René Descartes</h2>
+                            <p class="dates">1596 – 1650</p>
+                            <p class="location">Francia, siglo XVII. Revolución científica, nacimiento del racionalismo moderno. Contexto de las guerras de religión europeas y la búsqueda de certezas universales.</p>
+                        </div>
+
+                        <blockquote class="main-quote">
+                            "Cogito, ergo sum" — Pienso, luego existo.
+                            <cite><a href="referencias.html#ref-descartes-2010" target="_blank">(Descartes, 1637/2010)</a></cite>
+                        </blockquote>
+
+                        <div class="card-section">
+                            <h3>Concepción del ser humano</h3>
+                            <p>Descartes inaugura la Modernidad filosófica al poner al sujeto pensante como fundamento de todo conocimiento. Con la duda metódica descubre que puede dudar de todo (del mundo exterior, de su propio cuerpo, incluso de las verdades matemáticas) excepto de una cosa: que está dudando, es decir, pensando. De ahí su célebre <span class="latin-word" data-tooltip="pienso, luego existo">cogito ergo sum</span>: la certeza del yo pensante como primera verdad indubitable.</p>
+                            
+                            <p>Esto lo lleva a un dualismo radical: el ser humano está compuesto de dos sustancias completamente distintas. La <span class="latin-word" data-tooltip="cosa pensante">res cogitans</span> (sustancia pensante, el alma/mente) y la <span class="latin-word" data-tooltip="cosa extensa">res extensa</span> (sustancia material, el cuerpo). A diferencia de Aristóteles (para quien alma y cuerpo eran inseparables), Descartes los separa ontológicamente. El ser humano se define esencialmente por su pensamiento, por su conciencia. El cuerpo es una máquina que funciona según leyes mecánicas.</p>
+                            
+                            <p>Descartes es padre del idealismo cognoscitivo: no conocemos las cosas directamente, sino las ideas que nos formamos de ellas (los reflejos de las cosas en nuestra mente). El ser humano queda así definido como un sujeto de conocimiento, un yo autónomo que puede, mediante el correcto uso de la razón, alcanzar verdades universales sin necesidad de la autoridad religiosa.</p>
+                        </div>
+
+                        <div class="card-section">
+                            <h3>Contexto histórico-cultural</h3>
+                            <p>El siglo XVII europeo: revolución científica (Galileo, Kepler, Newton), guerras de religión que devastan Europa, y creciente desconfianza hacia las autoridades tradicionales (Iglesia, escolástica). En este contexto, Descartes busca un método universal que dé certeza al margen de las disputas teológicas. Su filosofía refleja el espíritu de una época que apuesta por la razón individual como fundamento del conocimiento y la autonomía del sujeto.</p>
+                        </div>
+
+                        <div class="card-section critical">
+                            <h3>Comentario crítico (cambios y continuidades)</h3>
+                            <p>Descartes opera una ruptura radical con la tradición medieval: el fundamento ya no es Dios sino el Yo pensante. La razón se emancipa de la teología. Pero introduce un problema que perseguirá a toda la filosofía moderna: el dualismo mente-cuerpo. Si mente y cuerpo son sustancias distintas, ¿cómo interactúan? Además, al reducir el ser humano a su pensamiento, Descartes inaugura una tradición que hipertrofia la dimensión racional e ignora las dimensiones corporales, emocionales y sociales del ser humano (dimensiones que la filosofía contemporánea recuperará con fuerza).</p>
+                        </div>
+                    </div>
+                </article>
+                </div>
+
+                <!-- Tarjeta 4: Blaise Pascal -->
+                <div class="swiper-slide">
+                <article class="timeline-card" data-epoch="modernidad" data-philosopher="pascal" id="pascal">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <span class="epoch-badge" style="background-color: #7b1fa2;">Modernidad</span>
+                            <h2>Blaise Pascal</h2>
+                            <p class="dates">1623 – 1662</p>
+                            <p class="location">Francia, siglo XVII. Contemporáneo de Descartes. Genio matemático, físico y filósofo. Contexto de la revolución científica y el jansenismo.</p>
+                        </div>
+
+                        <blockquote class="main-quote">
+                            "El hombre no es más que una caña, la más frágil de la naturaleza, pero es una caña pensante."
+                            <cite><a href="referencias.html#ref-pascal-2012" target="_blank">(Pascal, 1670/2012, §347)</a></cite>
+                        </blockquote>
+
+                        <div class="card-section">
+                            <h3>Concepción del ser humano</h3>
+                            <p>Pascal es la contracara del racionalismo cartesiano desde dentro de la Modernidad misma. Era uno de los geómetras más reconocidos de su época (a los 16 años escribió su tratado sobre las secciones cónicas), conocía el poder de la razón matemática. Pero precisamente por ello pensó mucho sobre sus límites.</p>
+                            
+                            <p>Pascal introduce una distinción fundamental: el <em>espíritu geométrico</em> y el <em>espíritu de fineza</em>. El espíritu geométrico opera con axiomas claros y deducciones lógicas (funciona para matemáticas y ciencias naturales). Pero el ser humano, por su sutileza, variedad y versatilidad, escapa a todo análisis lógico. Una "ética demostrada al modo geométrico" (como la de Spinoza) es, para Pascal, un absurdo.</p>
+                            
+                            <p>El ser humano es una paradoja viviente, una contradicción irresoluble. Es grandeza y miseria al mismo tiempo. Puede conocer el universo, pero un gas o una gota de agua bastan para matarlo. Sabe que muere (y en eso supera infinitamente a todo el universo, que no sabe nada). Según <a href="referencias.html#ref-cassirer-1967" target="_blank">Cassirer (1944/1967)</a>, para Pascal "el hombre no posee naturaleza, un ser simple u homogéneo; es una extraña mezcla de ser y no ser".</p>
+                            
+                            <p>Para Pascal, ni la lógica ni la metafísica pueden resolver el enigma humano. Solo la religión puede acercarse, no con una explicación racional sino reconociendo la condición paradójica del hombre: creado para lo más alto, pero caído y pervertido por el pecado original. El ser humano "sobrepasa infinitamente al hombre", por eso necesita escuchar una voz superior a su propia razón.</p>
+                        </div>
+
+                        <div class="card-section">
+                            <h3>Contexto histórico-cultural</h3>
+                            <p>Pascal vive en la Francia del siglo XVII, en plena revolución científica, pero también en el seno del jansenismo (movimiento católico riguroso que enfatiza la gracia divina y la corrupción de la naturaleza humana tras la caída). Esta doble pertenencia (científico y creyente) marca toda su antropología. Mientras Descartes confía en que la razón puede alcanzar la verdad por sí sola, Pascal (igualmente racional) insiste: el corazón tiene razones que la razón no conoce.</p>
+                        </div>
+
+                        <div class="card-section critical">
+                            <h3>Comentario crítico (cambios y continuidades)</h3>
+                            <p>Pascal es, dentro de la Modernidad, el gran crítico del optimismo racionalista. Mientras Descartes funda el sujeto sobre la certeza del pensamiento, Pascal lo desestabiliza mostrando su fragilidad constitutiva. Pascal anticipa temas de la filosofía contemporánea: la angustia existencial (Kierkegaard, Heidegger), los límites de la razón instrumental, y la idea de que el ser humano no es un problema a resolver sino un misterio a habitar. Su insistencia en la contradicción y la paradoja lo convierte en un puente entre la tradición medieval (la dependencia de Dios) y la modernidad crítica.</p>
+                        </div>
+                    </div>
+                </article>
+                </div>
+
+                <!-- Tarjeta 5: Michel Foucault -->
+                <div class="swiper-slide">
+                <article class="timeline-card" data-epoch="contemporaneidad" data-philosopher="foucault" id="foucault">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <span class="epoch-badge" style="background-color: #2e7d32;">Contemporaneidad</span>
+                            <h2>Michel Foucault</h2>
+                            <p class="dates">1926 – 1984</p>
+                            <p class="location">Francia, siglo XX. Postestructuralismo. Contexto de Mayo del 68, Guerra Fría, movimientos de liberación, crisis del sujeto moderno, surgimiento del neoliberalismo.</p>
+                        </div>
+
+                        <blockquote class="main-quote">
+                            "Mi papel consiste en mostrar a las personas que pueden ser mucho más libres de lo que creen."
+                            <cite><a href="referencias.html#ref-foucault-1984" target="_blank">(Foucault, 1982/1984)</a></cite>
+                        </blockquote>
+
+                        <div class="card-section">
+                            <h3>Concepción del ser humano</h3>
+                            <p>Foucault representa la ruptura más radical con la tradición filosófica sobre el ser humano. Su tesis central: el sujeto no es constituyente (como creía Descartes) sino que está constituido, es decir, la definición de hombre se hace, no viene predefinida por defecto. Lo que somos no procede de una esencia humana universal, sino de prácticas históricas de subjetivación y relaciones de poder que nos han formado.</p>
+                            
+                            <p>Como analiza <a href="referencias.html#ref-ibanez-2014" target="_blank">Ibáñez Gracia (2014)</a>, el procedimiento fundamental de Foucault consiste en "dinamitar espejismos para posibilitar insumisiones": destruir las evidencias que nos mantienen presos. Foucault no niega la existencia del sujeto, muestra que nuestra subjetividad es producto de determinadas prácticas históricas (y que, por lo tanto, puede ser transformada).</p>
+                            
+                            <p>Foucault revoluciona la comprensión del poder: el poder no es algo que se posee, no es una sustancia localizada. Es una relación dinámica que circula, que produce realidad. El poder no solo reprime: incita, crea, fabrica subjetividades. Además, donde hay poder hay necesariamente resistencia, y donde hay libertad hay poder. El poder se suicida tan pronto como aniquila la libertad (porque no puede existir sin ella).</p>
+                            
+                            <p>En su etapa final, Foucault se centra en la ética como práctica de libertad. Inspirándose en los griegos, estudia las "prácticas de sí" (técnicas mediante las cuales los sujetos se transforman a sí mismos). La ética es la condición ontológica de la libertad: la capacidad de darse sus propias reglas, de no ser el juguete de los apetitos ni de las instituciones. La libertad no es un estado que se alcanza, es una práctica continua de insumisión.</p>
+                            
+                            <p>Como dice Foucault: "Todas las cosas han sido hechas, y pueden ser desechas a condición de que sepamos cómo han sido hechas." La genealogía (hacer la historia de cómo las cosas llegaron a ser como son) es el instrumento para comprender el presente y transformarlo.</p>
+                        </div>
+
+                        <div class="card-section">
+                            <h3>Contexto histórico-cultural</h3>
+                            <p>La Francia de la segunda mitad del siglo XX: descolonización, Mayo del 68, auge y crisis del marxismo, surgimiento de movimientos feministas, LGBTQ+ y antipsiquiátricos, expansión del neoliberalismo. Foucault participa en luchas políticas (prisiones, psiquiatría, derechos de los homosexuales). Su pensamiento refleja una época que cuestiona todas las instituciones y evidencias heredadas de la Modernidad: el Estado, la familia, la sexualidad, la locura, la prisión, la medicina. Foucault también analiza la mercantilización neoliberal: la extensión de la lógica del mercado, la competitividad y el "empresario de sí mismo" a toda la vida.</p>
+                        </div>
+
+                        <div class="card-section critical">
+                            <h3>Comentario crítico (cambios y continuidades)</h3>
+                            <p>Foucault rompe radicalmente con la tradición cartesiana del sujeto autónomo y transparente a sí mismo. Donde Descartes encontraba certeza (el <span class="latin-word" data-tooltip="pienso, luego existo">cogito</span>), Foucault encuentra construcción histórica y efectos de poder. Donde Kant ve un sujeto moral universal, Foucault ve una producción contingente que puede ser transformada. Pero hay una continuidad paradójica con la tradición ilustrada: como Kant, Foucault se pregunta "¿qué somos en este momento presente?" y apuesta por la autonomía. Solo que la autonomía de Foucault no es un dato de la razón sino una práctica de resistencia y creación permanente. Foucault no es pesimista ni determinista: su obra entera busca mostrar que podemos ser diferentes de lo que somos, que podemos subvertir el <em>a priori</em> histórico que conforma nuestra experiencia.</p>
+                        </div>
+                    </div>
+                </article>
+                </div>
+
+                </div>
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
+                <!-- Navigation -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reflexión Final Personal -->
+    <section class="reflection-section" id="reflexion-personal">
+        <div class="container">
+            <h2>Reflexión personal: ¿Qué concepción del ser humano dialoga con mi presente?</h2>
+            <div class="reflection-content">
+                <p>Después de leer a Aristóteles (<em>Acerca del alma</em>), a Cassirer (<em>Antropología filosófica</em>) y los textos sobre Foucault (especialmente el artículo de Ibáñez Gracia), veo que el camino que ha recorrido el intento de responder a la pregunta ha pasado por todo tipo de reflexiones: metafísicas con los griegos y el medioevo, científicas con la modernidad, culturales con los contemporáneos.</p>
+                
+                <p>Coincido con Cassirer. A pesar del camino recorrido, la pregunta parece ser más difícil de resolver hoy que antes. La metafísica nos permitió reconocer la razón, de la razón pasamos a las respuestas teológicas (por lo menos en occidente) y nos mostraron la finitud de la razón y la necesidad de una luz divina que la completara para no permanecer en el error. El espíritu geométrico y el espíritu de fineza de Pascal lo confirman: la razón, la lógica, el método le dan al hombre las herramientas para intentar explicarse, sin embargo la contradicción infinita del pensamiento del ser humano (esa fineza entre ser y no ser) nos vuelve a poner en un punto ciego.</p>
+                
+                <p>El nuevo paradigma cuando el cosmos se abre ante el ser humano nos indica que no somos el centro del universo, nos muestra (parafraseando mal a Carl Sagan) que la finitud del hombre no es un fin sino un comienzo. Luego Darwin nos dice que todo es un proceso evolutivo y nos especializamos y categorizamos (como las especies) y ahora tenemos antropologías científicas, teológicas, culturales y filosóficas. Como dice Cassirer (vuelvo a coincidir), cada uno se especializa en algo y la antropología en sí es amplia; un universo lleno de constelaciones separadas por años luz de razonamientos e intuiciones que aún no logran conectarse para lograr la respuesta final.</p>
+                
+                <p>He decidido trabajar con Foucault. Como señala Ibáñez Gracia en su artículo, el procedimiento de Foucault consiste en "dinamitar espejismos para posibilitar insumisiones": destruir las evidencias que nos mantienen presos. El ser humano no es una esencia fija sino un producto de prácticas históricas. Foucault nos muestra que el poder no solo reprime, también crea, fabrica subjetividades. Y donde hay poder hay resistencia. Su idea de que "todas las cosas han sido hechas, y pueden ser deshechas a condición de que sepamos cómo han sido hechas" me parece fundamental.</p>
+                
+                <p>El ser humano es contradictorio por naturaleza, la antropología filosófica podría intentar definir ese problema. El ser humano es consciente de su entorno, lo puede modificar (incluso hasta destruirlo), eso también podría ser un punto de partida para su definición. El ser humano es empático, sentimental, actúa por instinto en muchos casos. Pero sobre todo, el ser humano es social y sus relaciones culturales, económicas y de poder con, contra y para el otro podrían ser lo que lo defina. Por eso Foucault: porque nos ayuda a entender cómo esas relaciones de poder nos constituyen, y cómo podemos transformarlas.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 — Antropología Filosófica UNAD</p>
+            <p><strong>Estudiante:</strong> David Emilio Sierra Puentes | <strong>Docente:</strong> Marisol Erazo Huertas</p>
+            <p><a href="referencias.html" class="footer-link">Referencias Bibliográficas</a> · Desarrollado como actividad académica</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
